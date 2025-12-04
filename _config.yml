@@ -1,0 +1,18 @@
+# GitHub Pages configuration for Air Trackr
+title: AirTrackr
+description: Air Quality & Pollution Monitor - Privacy Policy and Terms of Service
+theme: minima
+
+# Navigation
+header_pages:
+  - index.html
+  - terms.html
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Exclude files from build
+exclude:
+  - README.md
+  - LICENSE
